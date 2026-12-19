@@ -1,0 +1,66 @@
+{
+  "stats": {
+    "fetched": 30,
+    "duplicate_links": 0,
+    "prefilter_rejected": 12,
+    "scored_by_llm": 18,
+    "scored_by_rules": 0,
+    "llm_failures": 0,
+    "cache_hits": 18,
+    "leads_total": 15,
+    "leads_kept": 2,
+    "min_score": 6,
+    "reject_reasons": {
+      "intermediary or agency ('рекрутинг')": 2,
+      "no manual-routine signal": 10
+    },
+    "per_source": {
+      "file": {
+        "vacancies": 30,
+        "seconds": 0.0,
+        "error": ""
+      }
+    },
+    "timings": {
+      "collect": 0.01599999999962165,
+      "score": 0.0,
+      "total": 0.01599999999962165
+    }
+  },
+  "leads": [
+    {
+      "company": "L&L",
+      "score": 7,
+      "reason": "The vacancy is for processing incoming messages, which is a repetitive routine task that can be automated.",
+      "pain_signal": "incoming messages processing",
+      "scored_by": "llm",
+      "website": "",
+      "location": "Одеса",
+      "rule_hits": 1,
+      "vacancies": [
+        {
+          "title": "Менеджер ( обробка вхідних повідомлень)",
+          "link": "https://ua.jooble.org/jdp/-2378431599308633238",
+          "source": "file"
+        }
+      ]
+    },
+    {
+      "company": "ТОВ \"Охтирка м'ясопродукт\"",
+      "score": 6,
+      "reason": "The vacancy involves processing product orders, which fits routine back-office automation.",
+      "pain_signal": "order processing",
+      "scored_by": "llm",
+      "website": "",
+      "location": "Київ",
+      "rule_hits": 2,
+      "vacancies": [
+        {
+          "title": "Менеджер по роботі з клієнтами",
+          "link": "https://ua.jooble.org/jdp/-8056824823419456106",
+          "source": "file"
+        }
+      ]
+    }
+  ]
+}

@@ -1,4 +1,3 @@
 ﻿rank,company,score,reason,pain_signal,website,location,vacancies_count,vacancy_titles,links,scored_by,rule_hits
-1,ТОВ Слобода Сервис,9,The vacancy involves repetitive order processing and data entry tasks in 1C.,Processing orders and documentation in 1C,,Харків,1,Оператор 1С 8,https://ua.jooble.org/jdp/8349448257111734019,llm,3
-3,L&L,7,"The vacancy is for processing incoming messages, which is a repetitive routine task that can be automated.",incoming messages processing,,Одеса,1,Менеджер ( обробка вхідних повідомлень),https://ua.jooble.org/jdp/-2378431599308633238,llm,1
-4,"ТОВ ""Охтирка м'ясопродукт""",6,"The vacancy involves processing product orders, which fits routine back-office automation.",order processing,,Київ,1,Менеджер по роботі з клієнтами,https://ua.jooble.org/jdp/-8056824823419456106,llm,2
+1,L&L,7,"The vacancy is for processing incoming messages, which is a repetitive routine task that can be automated.",incoming messages processing,,Одеса,1,Менеджер ( обробка вхідних повідомлень),https://ua.jooble.org/jdp/-2378431599308633238,llm,1
+2,"ТОВ ""Охтирка м'ясопродукт""",6,"The vacancy involves processing product orders, which fits routine back-office automation.",order processing,,Київ,1,Менеджер по роботі з клієнтами,https://ua.jooble.org/jdp/-8056824823419456106,llm,2
