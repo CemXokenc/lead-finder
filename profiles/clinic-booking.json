@@ -1,0 +1,55 @@
+{
+  "name": "clinic-booking",
+  "description": "Example of a different niche: private clinics that handle appointment booking by hand",
+  "seller_offer": "appointment booking chatbots and automatic patient reminders for private clinics that currently handle bookings by phone and in spreadsheets",
+  "search": {
+    "keywords": [
+      "адміністратор клініки",
+      "адміністратор стоматологічної клініки",
+      "менеджер з запису пацієнтів"
+    ],
+    "locations": [
+      ""
+    ],
+    "pages": 2
+  },
+  "positive_signals": [
+    "запис",
+    "пацієнт",
+    "дзвінк",
+    "розклад",
+    "crm",
+    "excel",
+    "google sheets",
+    "облік",
+    "нагадуван"
+  ],
+  "negative_title_signals": [
+    "лікар",
+    "медсестра",
+    "молодша медична",
+    "асистент лікаря",
+    "технік",
+    "програміст",
+    "розробник"
+  ],
+  "negative_company_signals": [
+    "рекрутинг",
+    "кадрова агенці",
+    "агенція з працевлаштування",
+    "recruitment",
+    "staffing"
+  ],
+  "exclude_locations": [
+    "словаччина",
+    "польща",
+    "німеччина",
+    "чехія",
+    "за кордоном",
+    "slovakia",
+    "poland",
+    "germany",
+    "czech"
+  ],
+  "min_score": 7
+}
