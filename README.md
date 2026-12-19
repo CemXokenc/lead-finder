@@ -91,17 +91,25 @@ python -m leadfinder --help
 
 The run prints how long each source and each stage took.
 
-### Fast demo
+### Fast demo and example output
 
-A real search takes minutes (the crawler waits between requests). For presentations use a small sample built from a real run:
+A real search takes minutes (the crawler waits between requests, a hosted model has rate limits). For presentations the repository contains a small sample built from a real run:
+
+```bash
+python -m leadfinder --sources file                 # demo run on data/sample_vacancies.json
+python -m leadfinder --sources file --min-score 7   # same data, stricter threshold
+```
+
+The first run with a model calls it for every vacancy that passes the prefilter; later runs read the answers from the cache and take seconds. To rebuild the sample from your own run:
 
 ```bash
 python -m leadfinder                      # one real run; saves output/raw_vacancies.json
 python -m leadfinder.make_sample          # picks ~30 vacancies into data/sample_vacancies.json
-python -m leadfinder --sources file       # demo run, takes seconds
 ```
 
-The sample mixes vacancies that pass the filter with some that do not, and leaves out sole proprietors (ФОП), whose names are personal data of private individuals. Until you generate it, `data/sample_vacancies.json` contains synthetic placeholder companies and the program says so.
+The sample mixes vacancies that pass the filter with some that do not. It leaves out sole proprietors (ФОП), whose names are personal data of private individuals, and removes links, e-mails, @handles and phone numbers from the vacancy texts.
+
+`examples/` holds the result of the demo run above, scored with Gemini (`gemini-3.5-flash-lite`): `leads.csv` (the leads), `all_companies.csv` (every scored company with the reason and a `passed` flag) and `leads.json` (the same with run statistics).
 
 Tests: `pip install -r requirements-dev.txt && python -m pytest -q`
 
